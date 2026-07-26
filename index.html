@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Work Lab — we test AI tools on real work before telling you to use them</title>
+<meta name="description" content="Tested agent harnesses for people running one-person businesses. Every claim measured on real agent runs.">
+<style>
+:root{--bg:#0B0B12;--fg:#F4F4F8;--mut:#A2A2B5;--card:#15151F;
+--coral:#FF4D2E;--pink:#FF2D78;--green:#2AF598;--violet:#C224C8;--blue:#0B5CFF}
+*{margin:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:800;letter-spacing:3px;font-size:15px;background:linear-gradient(90deg,var(--coral),var(--pink),var(--green),var(--violet),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a.btn{text-decoration:none;font-weight:700;font-size:14px;padding:10px 18px;border-radius:24px;background:var(--fg);color:var(--bg)}
+.hero{padding:72px 0 48px}
+.hero h1{font-size:clamp(34px,6vw,64px);font-weight:900;line-height:1.08;max-width:820px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--green),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin-top:22px;font-size:19px;color:var(--mut);max-width:640px}
+.hero .cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.cta a{text-decoration:none;font-weight:800;padding:14px 26px;border-radius:30px;font-size:16px}
+.cta .primary{background:linear-gradient(90deg,var(--coral),var(--pink));color:#fff}
+.cta .ghost{border:2px solid #33334a;color:var(--fg)}
+.stat-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:56px 0 0}
+.stat{background:var(--card);border-radius:18px;padding:22px}
+.stat b{display:block;font-size:38px;font-weight:900}
+.stat span{color:var(--mut);font-size:14px}
+.stat:nth-child(1) b{color:var(--coral)}.stat:nth-child(2) b{color:var(--green)}.stat:nth-child(3) b{color:var(--blue)}
+section{padding:64px 0}
+h2{font-size:32px;font-weight:900;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:32px;max-width:640px}
+.exp{background:var(--card);border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.exp .col h3{font-size:15px;letter-spacing:2px;color:var(--mut);margin-bottom:14px}
+.exp .col.no h3{color:var(--coral)}.exp .col.yes h3{color:var(--green)}
+.exp li{margin:0 0 10px 18px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border-radius:20px;overflow:hidden;text-decoration:none;display:block;transition:transform .15s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;display:block;aspect-ratio:1}
+.card .meta{padding:16px 18px;display:flex;justify-content:space-between;align-items:center}
+.card .meta b{font-size:16px}
+.card .meta span{font-weight:800;color:var(--green)}
+.note{background:linear-gradient(90deg,#1a1a28,#14141f);border:1px solid #26263a;border-radius:16px;padding:18px 22px;color:var(--mut);font-size:15px;margin-top:26px}
+.articles a{display:block;background:var(--card);border-radius:16px;padding:22px;margin-bottom:14px;text-decoration:none}
+.articles b{font-size:18px}
+.articles p{color:var(--mut);font-size:15px;margin-top:6px}
+footer{border-top:1px solid #22222f;padding:36px 0;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--fg)}
+@media(max-width:720px){.exp{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">AI WORK LAB</div>
+  <a class="btn" href="https://gabinova07.gumroad.com" target="_blank" rel="noopener">Store →</a>
+</nav>
+
+<div class="hero">
+  <h1>Most AI agents fail for one boring reason: <em>they forget everything.</em></h1>
+  <p>We build harnesses that give your AI assistant your prices, your policies, and your voice — and we prove they work by running the same task twice and measuring the difference.</p>
+  <div class="cta">
+    <a class="primary" href="https://gabinova07.gumroad.com/l/solopreneur-bundle" target="_blank" rel="noopener">Get the bundle — $39</a>
+    <a class="ghost" href="#experiment">See the experiment</a>
+  </div>
+  <div class="stat-band">
+    <div class="stat"><b>12 → 0</b><span>clarifying questions on the same inbox task</span></div>
+    <div class="stat"><b>10 / 10</b><span>house policies applied exactly, with the harness</span></div>
+    <div class="stat"><b>2 runs</b><span>same pattern reproduced on a fresh rerun</span></div>
+  </div>
+</div>
+
+<section id="experiment">
+  <h2>The experiment</h2>
+  <p class="sub">Same AI, same 8-email inbox, same one-sentence task — run twice. The only variable: two markdown files (a 10-rule playbook and a memory file).</p>
+  <div class="exp">
+    <div class="col no">
+      <h3>WITHOUT THE HARNESS</h3>
+      <ul>
+        <li>12–15 clarifying questions back to the founder</li>
+        <li>Drafts full of [placeholders]</li>
+        <li>Booked a call for a VC — the founder isn't raising</li>
+        <li>Offered a discount that doesn't exist</li>
+      </ul>
+    </div>
+    <div class="col yes">
+      <h3>WITH THE HARNESS</h3>
+      <ul>
+        <li>0 questions — send-ready replies</li>
+        <li>10/10 house policies applied, rule by rule</li>
+        <li>Called the VIP customer by her nickname, with the known fix</li>
+        <li>Flagged only the decisions a human must make</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note">Honest fine print: controlled scenarios with self-authored fixtures and fictional parties, one to two runs per condition. It demonstrates the mechanism, not an industry statistic — and every pack ships the full test so you can rerun it on your own setup.</div>
+</section>
+
+<section>
+  <h2>Tested packs</h2>
+  <p class="sub">Each pack = a 10-rule playbook template + memory template + the complete rerunnable experiment + a 5-minute copy-paste installer.</p>
+  <div class="grid">
+    <a class="card" href="https://gabinova07.gumroad.com/l/solopreneur-bundle" target="_blank" rel="noopener"><img src="assets/bundle.png" alt="Solopreneur Bundle"><div class="meta"><b>Solopreneur Bundle</b><span>$39</span></div></a>
+    <a class="card" href="https://gabinova07.gumroad.com/l/solo-founder-pack" target="_blank" rel="noopener"><img src="assets/solo-founder.png" alt="Solo Founder Pack"><div class="meta"><b>Solo Founder</b><span>$12</span></div></a>
+    <a class="card" href="https://gabinova07.gumroad.com/l/content-creator-pack" target="_blank" rel="noopener"><img src="assets/content-creator.png" alt="Content Creator Pack"><div class="meta"><b>Content Creator</b><span>$12</span></div></a>
+    <a class="card" href="https://gabinova07.gumroad.com/l/indie-developer-pack" target="_blank" rel="noopener"><img src="assets/indie-developer.png" alt="Indie Developer Pack"><div class="meta"><b>Indie Developer</b><span>$12</span></div></a>
+    <a class="card" href="https://gabinova07.gumroad.com/l/digital-seller-pack" target="_blank" rel="noopener"><img src="assets/digital-seller.png" alt="Digital Seller Pack"><div class="meta"><b>Digital Seller</b><span>$12</span></div></a>
+    <a class="card" href="https://gabinova07.gumroad.com/l/freelancer-pack" target="_blank" rel="noopener"><img src="assets/freelancer.png" alt="Freelancer Pack"><div class="meta"><b>Freelancer</b><span>$12</span></div></a>
+  </div>
+  <div class="note">Launch week: code <b style="color:var(--green)">LAUNCH25</b> takes 25% off everything.</div>
+</section>
+
+<section class="articles">
+  <h2>Field notes</h2>
+  <p class="sub">What we're testing and what we found — no news, only things you can actually run.</p>
+  <a href="article-agent-memory.html"><b>The agents that never forget: what folder-scale memory actually changes</b><p>Five ideas from the new generation of memory-first agent tools — and the test that separates demos from coworkers.</p></a>
+</section>
+
+<footer>
+  <div>AI Work Lab — we test whether AI tools actually improve real work, before we tell you to use them.</div>
+  <div><a href="https://x.com/gabin1234" target="_blank" rel="noopener">X</a> · <a href="https://gabinova07.gumroad.com" target="_blank" rel="noopener">Gumroad</a></div>
+</footer>
+</div>
+</body>
+</html>

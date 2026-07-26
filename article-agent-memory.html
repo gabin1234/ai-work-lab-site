@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The agents that never forget — AI Work Lab</title>
+<meta name="description" content="What folder-scale memory actually changes for AI agents — field notes from AI Work Lab.">
+<style>
+:root{--bg:#0B0B12;--fg:#F4F4F8;--mut:#A2A2B5;--card:#15151F;--green:#2AF598;--blue:#0B5CFF}
+*{margin:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.75}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:800;letter-spacing:3px;font-size:15px;text-decoration:none;background:linear-gradient(90deg,#FF4D2E,#FF2D78,#2AF598,#C224C8,#0B5CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+article{padding:40px 0 80px}
+h1{font-size:clamp(30px,5vw,44px);font-weight:900;line-height:1.15;margin-bottom:8px}
+.date{color:var(--mut);font-size:14px;margin-bottom:34px}
+p{margin-bottom:20px;font-size:17px}
+h2{font-size:24px;font-weight:800;margin:36px 0 14px}
+strong{color:var(--green)}
+a{color:var(--fg)}
+.box{background:var(--card);border-radius:16px;padding:22px;margin:26px 0;color:var(--mut);font-size:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="index.html">AI WORK LAB</a></nav>
+<article>
+<h1>The agents that never forget: what folder-scale memory actually changes</h1>
+<div class="date">Field notes · July 2026</div>
+
+<p>Most AI agents fail for one boring reason: they forget everything. You explain your project, your tools, and your workflow — then the next session starts from zero.</p>
+<p>The first generation of fixes was a single markdown file: a <code>MEMORY.md</code> the agent reads at startup. Better than nothing. But one file is one page of memory, and it goes stale fast.</p>
+<p>We've been watching a new generation of tools treat memory as a <strong>structure</strong>, not a file. The most complete example we've seen so far is <a href="https://argo.ceo/" target="_blank" rel="noopener">Argo</a>, a local desktop agent built by an independent developer. Five ideas in it are worth understanding even if you never install it.</p>
+
+<h2>1. Folders, not files</h2>
+<p>Argo's memory isn't one note — it's an entire folder tree: per-agent records, per-task records, keywords, tags, and shared board memos. Capacity stops being the bottleneck.</p>
+<h2>2. Retrieval, not recall</h2>
+<p>A scaffold classifies work by category, tags it, and grades whether a memory is actually needed before it enters context. Only task-relevant memory gets loaded — fewer tokens, fewer hallucinations.</p>
+<h2>3. Linked knowledge</h2>
+<p>Yesterday's work links to today's when they're similar, wiki-style. Knowledge compounds instead of piling up.</p>
+<h2>4. Continuity across devices</h2>
+<p>Walk away from your desk, send a Telegram message, and the agent continues the exact task with zero re-explaining. The context follows you, not the machine.</p>
+<h2>5. Repetition becomes skill</h2>
+<p>Do a task twice and the agent saves it as a reusable skill; the third time is faster. Memory turning into capability.</p>
+
+<h2>Our take</h2>
+<p>Whether you adopt a tool like Argo or build the structure yourself with plain markdown, the test is the same — and it's the test we apply to everything at AI Work Lab:</p>
+<p>Run a real task twice. Once from zero, once with memory in place. Measure the setup you skipped, the information it found on its own, the time to done, and the mistakes it didn't make.</p>
+<p><strong>If the numbers don't move, it's a demo. If they do, you've hired a coworker.</strong></p>
+
+<div class="box">We ran exactly this experiment across five kinds of one-person business — the harnesses and the full test ship as <a href="https://gabinova07.gumroad.com" target="_blank" rel="noopener">tested packs on our store</a>.</div>
+</article>
+</div>
+</body>
+</html>
